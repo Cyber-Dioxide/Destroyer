@@ -1,9 +1,5 @@
 # Destroyer
-A tool to make any website or web server busy by sending requests of your own preference! If you have any question iam mostly active on Instagram @saadkhan041 or @coding_memz
-# Service
-* To get your own custom hacking tool, dm me on instagram @coding_memz
-* Get the 14M passwords list containing worlds mostly used passwords, dm me on instagram @coding_memz.
-* Get the worlds best hacking course, dm me on instagram @coding_memz
+A tool to make any website or web server busy by sending requests of your own preference!
 
 # New Relese
 This tool is no longer updated. I've coded much better version of this tool that can attack on all layers with firewall non detection function. The tool is paid. Contact me on telegram @coding_memz
@@ -25,5 +21,4 @@ Now
 
 Wait untill all requests are sent!
 
-# Help
-if you are facing any error,or any help,any suggestion, dm me on instagram @coding_memz
+
